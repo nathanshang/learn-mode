@@ -1,0 +1,17 @@
+{
+  "name": "learn-mode",
+  "displayName": "Learn Mode",
+  "version": "1.0.0",
+  "description": "防淹没学习模式（Skeleton First, Parking-Lot Q&A）：首轮一次给齐完整核心概念与数学公式，追问阶段用问题停车场与单题短答保护工作记忆，支持大专题侧栏笔记分离。",
+  "author": {
+    "name": "nathanshang",
+    "url": "https://github.com/nathanshang"
+  },
+  "homepage": "https://github.com/nathanshang/learn-mode",
+  "repository": "https://github.com/nathanshang/learn-mode",
+  "suggestedPrompts": [
+    "帮我系统理解 LPIPS 的原理与数学公式，以及它和 PSNR 的异同",
+    "教我理解扩散模型（DDPM）的前向加噪与反向去噪推导",
+    "帮我拆解这篇论文的核心方法，并把公式写成可对照的侧栏笔记"
+  ]
+}
